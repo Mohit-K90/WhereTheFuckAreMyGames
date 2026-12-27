@@ -1,0 +1,11 @@
+[package]
+name="WhereTheFuckAreMyGames"
+version="2.0.0"
+edition="2021"
+[dependencies]
+eframe={version="=0.29.1",default-features=false,features=["glow","default_fonts"]}
+rfd="=0.15.1"
+winreg="=0.52.0"
+[profile.release]
+opt-level="s"
+strip=true
